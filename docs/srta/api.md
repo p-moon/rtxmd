@@ -1565,6 +1565,7 @@ saastool resetds -ds geofac
 | binds | array of Binds | 是 | 绑定列表 |
 | binds.bind_id | int64 | 是 | 绑定的ID |
 | binds.bind_type | BindType | 是 | 绑定类型<br/>AdgroupId = 1;//广告ID<br/>AccountId = 3;//广告主ID  |
+| binds.target_id | string | 是 | 策略ID |
 | binds.account_id | int64 | 是 | 广告主ID |
 | binds.bind_source | BindSourceType | 否 | 绑定操作来源<br/>DefaultBindSourceType = 0;  //广告主或未填写<br/>ThirdPartyApi = 1;//第三方API<br/>ADQ = 2;//ADQ平台<br/>MP = 3;//MP平台<br/>MktApi = 4;//MarketingAPI |
 
@@ -1598,6 +1599,7 @@ saastool resetds -ds geofac
 | binds | array of Binds | 是 | 解绑列表 |
 | binds.bind_id | int64 | 是 | 要解绑的ID |
 | binds.bind_type | BindType | 是 | 解绑定类型<br/>AdgroupId = 1;//广告ID<br/>AccountId = 3;//广告主ID  |
+| binds.target_id | string | 是 | 策略ID |
 
 **返回参数**：
 
